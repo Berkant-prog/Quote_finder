@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+pydantic
+elasticsearch[async]>=8.15,<9.0
